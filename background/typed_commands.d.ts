@@ -56,7 +56,7 @@ interface BgCmdOptions {
     mode: "create" | /* all others are treated as "goto"  */ "goto" | "goTo"
     type: null | "tab" | "frame"
     swap: boolean // swap meanings of shiftKey
-    global: boolean // treat all mark names as global marks, ignoring shiftKey
+    global: boolean // (default: true) treat all mark names as global marks, ignoring shiftKey
     prefix: true | false
     parent: boolean
     storeCount: boolean

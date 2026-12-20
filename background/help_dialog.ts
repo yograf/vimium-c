@@ -358,8 +358,8 @@ const commandGroups_: {
     , "enterInsertMode", "$key:string, unhover, reset"
     , "enterVisualMode"
     , "enterVisualLineMode"
-    , "Marks.activateCreate", "$swap, global"
-    , "Marks.activate", "$prefix=true, swap, global, mapKey"
+    , "Marks.activateCreate", "$global=true, swap"
+    , "Marks.activate", "$prefix=true, global=true, swap, mapKey"
     , "Marks.clearLocal", 1
     , "Marks.clearGlobal", 1
     , "openUrl", "$url:string, urls:string[], reuse=newFg/current/newBg/reuse, incognito, window, position"

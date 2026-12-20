@@ -61,7 +61,7 @@ export const activate = (options: CmdOptions[kFgCmd.marks], count: number): void
     }
     post_({ H: kFgReq.didLocalMarkTask, c: options, i: count, n: !tempPos })
   } else {
-    local = (OnFirefox ? hasShift_ff!(event.e) : event.e.shiftKey) !== options.s
+    local = !options.g && (OnFirefox ? hasShift_ff!(event.e) : event.e.shiftKey) !== options.s
     post_<kFgReq.marks>({
       H: kFgReq.marks, c: options, l: local, k: event.i, n: keyChar,
       s: options.a ? dispatchMark(0, !local) : local && (storage = localStorage)

@@ -363,6 +363,7 @@ interface CmdOptions {
     /** action */ a: kMarkAction.goto | kMarkAction.create
     /** not store a persistent mark for number keys */ n: boolean
     /** swap shiftKey */ s: boolean
+    /** all marks are global */ g?: boolean
     /** action title */ t: string
     /** extra options */ o: OpenPageUrlOptions & Req.FallbackOptions
   }

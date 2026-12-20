@@ -314,6 +314,7 @@ export const marksActivate_ = (): void | kBgCmd.marksActivate => {
   const key = get_cOptions<C.marksActivate>().key
   const options: CmdOptions[kFgCmd.marks] = {
     a: action, n: !get_cOptions<C.marksActivate>().storeCount, s: get_cOptions<C.marksActivate>().swap !== true,
+    g: !!get_cOptions<C.marksActivate>().global,
     t: "", o: get_cOptions<C.marksActivate, true>() as OpenPageUrlOptions & Req.FallbackOptions
   }
   if (typeof key === "string" && key.trim().length === 1) {
